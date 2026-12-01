@@ -19,7 +19,7 @@ resources:
     auto-fetch: true
     # When changing the image, also update the command in src/service-config.yaml:
     # the upstream image uses /usr/bin/tini -- npm start; the Rock uses npm start.
-    upstream-source: ghcr.io/kubeflow/dashboard/dashboard:v2.0.1
+    upstream-source: docker.io/charmedkubeflow/centraldashboard:2.0.0-rc.0-0d3c8fd-20261201051921
 provides:
   links:
     interface: kubeflow_dashboard_links
